@@ -1,0 +1,3 @@
+baseURL = 'https://debuginfod.getsol.us/'
+languageCode = 'en-us'
+title = 'Solus debuginfod Service'
